@@ -1,0 +1,2 @@
+• BROADCAST MEDIA ARCHIVE COST MODEL AND RISK ACCEPTANCE BRIEF
+This folder presents a three-year financial model ($451,900 total budget) and executive business case for curating 120,000 video segments and closed-caption files at HCCTV. It also includes a decision memo documenting specific FERPA privacy and YouTube copyright risks under a 50 percent quality assurance budget cut, proposing a risk-tiered oversight model to protect public releases.

@@ -1,0 +1,2 @@
+VENDOR DUE DILIGENCE FRAMEWORK FOR AI DATA LABELING
+This artifact provides a practical six-point evaluation checklist for screening third-party data annotation vendors prior to contract signing. It covers labor ethics, domain qualifications, inter-annotator consensus rules, HIPAA/SOC 2 security controls, subcontracting limits, and rework guarantees.

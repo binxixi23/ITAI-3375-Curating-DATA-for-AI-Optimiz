@@ -1,0 +1,2 @@
+• CAPSTONE PROJECT: VIRAL PNEUMONIA CHEST X-RAY METADATA CURATION
+This folder contains an end-to-end curation package for 1,345 Viral Pneumonia chest X-ray records from Kaggle. It includes the cleaned CSV catalog, a reproducible Python cleaning pipeline, a full Data Sheet documenting missing demographics and 256x256 resolution mismatches, a HIPAA/NIST Governance Plan, and an empirical validation record showing a 14% visual defect rate across 100 manually audited images.

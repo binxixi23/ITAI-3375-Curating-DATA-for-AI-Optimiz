@@ -1,0 +1,2 @@
+DATA GOVERNANCE, PRIVACY, AND INCIDENT RESPONSE PLAN
+This folder outlines regulatory compliance mapping (HIPAA Safe Harbor, intellectual property boundaries, and NIST AI RMF), role-based decision rights, lifecycle audit checkpoints, and a 60-minute incident response procedure for containing exposed personal data.
